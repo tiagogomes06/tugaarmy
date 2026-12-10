@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://tugaarmy.pt">
-    <img src="assets/hero.svg" alt="Tuga Army. Viver. Conectar. Evoluir." width="100%">
+    <img src="media/hero.svg" alt="Tuga Army. Viver. Conectar. Evoluir." width="100%">
   </a>
 </p>
 
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/stats.svg" alt="340 mil membros. 43 servidores em 5 modos de jogo. 7 anos de comunidade, desde 16 de março de 2019. Número 1 em Portugal." width="100%">
+  <img src="media/stats.svg" alt="340 mil membros. 43 servidores em 5 modos de jogo. 7 anos de comunidade, desde 16 de março de 2019. Número 1 em Portugal." width="100%">
 </p>
 
 ## More than a game, an identity
@@ -24,7 +24,7 @@ A Tuga Army é a maior comunidade de Counter-Strike 2 em Portugal. Nasceu a 16 d
 Aqui joga-se para ganhar e para melhorar, mas também para fazer amigos. Jogar é grátis: escolhes um servidor e entras.
 
 <p align="center">
-  <img src="assets/modos.svg" alt="Modos de jogo: Competitivo, Retakes, AWP, FFA e Arenas." width="100%">
+  <img src="media/modos.svg" alt="Modos de jogo: Competitivo, Retakes, AWP, FFA e Arenas." width="100%">
 </p>
 
 ## Modos de jogo
@@ -53,7 +53,7 @@ Aqui joga-se para ganhar e para melhorar, mas também para fazer amigos. Jogar �
 3. Já dentro do servidor, escreve `!menu` no chat.
 
 <p align="center">
-  <img src="assets/comandos.svg" alt="Comandos do chat: !menu, !skins, !rank, !top, !faceit e !vip." width="100%">
+  <img src="media/comandos.svg" alt="Comandos do chat: !menu, !skins, !rank, !top, !faceit e !vip." width="100%">
 </p>
 
 <details>
@@ -80,7 +80,7 @@ Aqui joga-se para ganhar e para melhorar, mas também para fazer amigos. Jogar �
 
 <p align="center">
   <a href="https://tugaarmy.pt/informacoes">
-    <img src="assets/atualizacoes.svg" alt="Últimas atualizações: Cobblestone na rotação de mapas, novo !menu, nova loja no AWP, oferecer VIP pelo site." width="100%">
+    <img src="media/atualizacoes.svg" alt="Últimas atualizações: Cobblestone na rotação de mapas, novo !menu, nova loja no AWP, oferecer VIP pelo site." width="100%">
   </a>
 </p>
 
@@ -106,14 +106,14 @@ Também há planos de 3 meses, desde 5,00 €. Os preços atuais estão sempre e
 
 <p align="center">
   <a href="https://tugaarmy.pt/sobre">
-    <img src="assets/historia.svg" alt="A história da Tuga Army, de 2019 a 2026: fundação em 2019, reestruturação em 2020, nova identidade em 2021, o slogan em 2022, topo do GameTracker em 2023, regresso em 2024, primeiro torneio e 43 servidores em 2025, sete anos e novo site em 2026." width="100%">
+    <img src="media/historia.svg" alt="A história da Tuga Army, de 2019 a 2026: fundação em 2019, reestruturação em 2020, nova identidade em 2021, o slogan em 2022, topo do GameTracker em 2023, regresso em 2024, primeiro torneio e 43 servidores em 2025, sete anos e novo site em 2026." width="100%">
   </a>
 </p>
 
 A história completa está em [tugaarmy.pt/sobre](https://tugaarmy.pt/sobre).
 
 <p align="center">
-  <img src="assets/valores.svg" alt="Aquilo em que acreditamos: Ambição, União, Respeito, Curiosidade, Compromisso, Determinação, Humildade, Diversão." width="100%">
+  <img src="media/valores.svg" alt="Aquilo em que acreditamos: Ambição, União, Respeito, Curiosidade, Compromisso, Determinação, Humildade, Diversão." width="100%">
 </p>
 
 ## Ajuda e contacto
